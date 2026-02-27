@@ -1,0 +1,95 @@
+Total pairs: 434
+Pattern breakdown: {'quote_paren': 5, 'inline_comma': 429}
+
+Top 10 sources:
+   113  AOATT, 1972.pdf
+    58  Veenhof, Klaas R. - Aspects of Old Assyrian Trade 
+    52  Dercksen, J. G. - The Old Assyrian Copper Trade in
+    36  Dercksen, J. G. - Old Assyrian Institutions (OAI).
+    30  Larsen 1976 - The Old Assyrian City-state and Its 
+    24  Kraus et al - Altbabylonische Briefe vols. 1-14. A
+    15  Dercksen, J.G. et al. - Veenhof Anniversary Volume
+    12  Dercksen, J. G. - Old Assyrian Institutions, MOS 4
+    11  Soldt, W.H. van ed. - Veenhof Anniversary Volume. 
+    10  Van Driel, DR. G. - The Cult of Aššur. SSN 13, 196
+
+=== Sample pairs (indices 50-70) ===
+[51] inline_comma
+  T: i-BI-sa ana A 5\nDUMU B addin
+  E: I gave 15 shekels of silver for i. to A son of B
+
+[52] inline_comma
+  T: ni-ib-ra-ru\n287) Ez. 27,20 mentions biğdé hofès lerikbâ
+  E: h.-cloths for riding
+
+[53] inline_comma
+  T: wa-Df-um with the adj. étium
+  E: dark coloured
+
+[54] inline_comma
+  T: a-nu-um to e-nu-sû
+  E: its harness
+
+[55] inline_comma
+  T: a-ni-im in TC i,\ni6, 31 to [w]a-ni-<qi->im, referring to waniqum
+  E: donkey foal
+
+[56] inline_comma
+  T: U-ZU-IN-MA-TIM, which he takes to mean , u-Siı-\ni n ma-tim
+  E: S. the weak one
+
+[57] inline_comma
+  T: ku-du-ku-ni-ni 12 lu-şa-lıe-er-ma lei-tam li-di-na-kum
+  E: I gave\nhim io shekels of silver as
+
+[58] inline_comma
+  T: mi-is-lâ i-na KÙ . BABBAR piı-ku-nu a-lâ-qiı
+  E: in all you have\n
+
+[59] inline_comma
+  T: a-na-ku\nda-a-si 8 ds-qûl
+  E: of the 27 minas, the datum which we incurred, A has\n
+
+[60] inline_comma
+  T: li-wi-tim 15 [u x +] 2 ku-ta-ni 16 SIG5 a-na C 17 e-zi-ib
+  E: (Some?)\nthereof I gave to the native who had smuggled tin for me. From those\nbeing smuggled goods 
+
+[61] inline_comma
+  T: pd-zu-ur-tim 27 li-ru-bu-ni-ma ğé-bi4-ld-ni-ğu-nu-ma
+  E: my textiles,\nthereof(?) two of good quality should enter ina p. and then you should\nsend them
+
+[62] inline_comma
+  T: pd-zu-ur-tim 14 e-zi-ib
+  E: as for the tex-\ntiles of A, if he has left any textiles ina 1). (send me a message)
+
+[63] inline_comma
+  T: zu-ur-tim 29 is-tù Û-la-\nma a-di 30 Bu-ru-us-0-tim ag-mu-ur
+  E: I spent 3o minas of copper for\nsmuggling, from Ullama until Buru§handa
+
+[64] inline_comma
+  T: a-pu-ui
+  E: in addition to\nthe (costs) of smuggling we paid here 1/6 shekel apiece to\n; 1/6 shekel\nand 10 gra
+
+[65] inline_comma
+  T: d-zu-ur-t[i] x x [x x] 28 d§-qûl
+  E: I paid the\n(costs of) smuggling\n
+
+[66] inline_comma
+  T: d-zi-ri-im 10 Stu-up-ra-ma 11\na-ti-e-a 12 lu-sé-ri-bu-nim-ma
+  E: send\nthem the order that they should have my textiles brought in (to the town)\nwith a smuggler ...
+
+[67] inline_comma
+  T: mu-pd-zi-ri-im
+  E: x\nshekels of silver payment to a smuggler
+
+[68] inline_comma
+  T: pd-zu-ru-ni û a-na 20 i-a-im\n439) One may compare muqarribum
+  E: someone who brings near
+
+[69] inline_comma
+  T: u-ra-ma 18 l u-ub-lu-ni-su-ma
+  E: let them travel on to\nTimilkia to reach my merchandise and, if the
+
+[70] inline_comma
+  T: lıa-ya-an siı-qi-nim 1° i-pd-té-ma a-ma-lâ 11 té-ey-ti-kà né-fid-âs
+  E: as\nfor the

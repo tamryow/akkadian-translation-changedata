@@ -1,0 +1,30 @@
+Total pages processed: 4722
+Total pairs: 698
+
+Source breakdown:
+  inline_comma: 387
+  parallel: 191
+  interlinear: 98
+  quote_paren: 22
+
+Top 20 PDFs:
+  143: Larsen 2010 - The Archive of the Šalim-Aššur Family, Vol. 1. The First
+  70: AKT 5, 2008.pdf
+  59: AOATT, 1972.pdf
+  51: Larsen 2002 - The Aššur-nada Archive. PIHANS 96, 2002.pdf
+  38: Dercksen, J. G. - The Old Assyrian Copper Trade in Anatolia. (OACTA) P
+  33: AKT 6, 2008.pdf
+  30: Dercksen, J. G. - Old Assyrian Institutions (OAI). MOS 4. PIHANS 98, 2
+  30: Veenhof, Klaas R. - Aspects of Old Assyrian Trade and Terminology. SD 
+  16: Dercksen, J. G. ed. - Assyria and Beyond, Studies Presented to Mogens 
+  14: Dercksen, J.G. et al. - Veenhof Anniversary Volume. PIHANS 89, 2001.pd
+  13: Michel, Cecile ed. - Old Assyrian Studies in Memory of Paul Garelli. P
+  12: Dercksen, J. G. - Old Assyrian Institutions, MOS 4. PIHANS 98, 2004 (2
+  11: Barjamovic, Gojko - A Historical Geography of Ancient Anatolia in the 
+  9: Soldt, W.H. van ed. - Veenhof Anniversary Volume. PIHANS 89, 2001.pdf
+  8: Dercksen_2004_LarsenFS_society.pdf
+  7: Larsen 1976 - The Old Assyrian City-state and Its Colonies. Mesopotami
+  6: Bongenaar, A.C.V.M. - Interdependency of Institutions and Private Entr
+  6: Postgate, Nicholas - The Land of Assur & the Yoke of Assur (2007) (1).
+  6: Veenhof, Klaas R. - The Old Assyrian List of Year Eponyms from Karum K
+  5: Barjamovic, G., Hertel, T. & M. Larsen - Ups and Downs. 2011 (preprint

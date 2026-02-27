@@ -1,0 +1,54 @@
+{
+  "training_data": {
+    "total": 1562,
+    "transliteration": {
+      "count": 1562,
+      "min": 21,
+      "max": 4057,
+      "mean": 473,
+      "p25": 197,
+      "p50": 362,
+      "p75": 636
+    },
+    "translation": {
+      "count": 1562,
+      "min": 6,
+      "max": 3995,
+      "mean": 504,
+      "p25": 182,
+      "p50": 389,
+      "p75": 679
+    }
+  },
+  "extracted_data": {
+    "total": 698,
+    "sources": {
+      "inline_comma": 387,
+      "interlinear": 98,
+      "quote_paren": 22,
+      "parallel": 191
+    },
+    "transliteration": {
+      "count": 698,
+      "min": 13,
+      "max": 1990,
+      "mean": 353,
+      "p25": 27,
+      "p50": 75,
+      "p75": 640
+    },
+    "translation": {
+      "count": 698,
+      "min": 8,
+      "max": 1957,
+      "mean": 321,
+      "p25": 27,
+      "p50": 104,
+      "p75": 527
+    }
+  },
+  "combined": {
+    "total": 2260,
+    "increase_pct": 44.7
+  }
+}

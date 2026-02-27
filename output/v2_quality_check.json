@@ -1,0 +1,93 @@
+{
+  "top_pdfs": [
+    [
+      "CAD (N-Z).pdf",
+      153
+    ],
+    [
+      "NABU 1987.1 - 4014.4.pdf",
+      141
+    ],
+    [
+      "Kraus et al - Altbabylonische Briefe vols. 1-14. A",
+      130
+    ],
+    [
+      "AOATT, 1972.pdf",
+      107
+    ],
+    [
+      "Dercksen, J. G. - The Old Assyrian Copper Trade in",
+      49
+    ],
+    [
+      "Veenhof, Klaas R. - Aspects of Old Assyrian Trade ",
+      48
+    ],
+    [
+      "Dercksen, J. G. - Old Assyrian Institutions (OAI).",
+      46
+    ],
+    [
+      "Dercksen, J.G. et al. - Veenhof Anniversary Volume",
+      38
+    ],
+    [
+      "Abbreviations for AfO.pdf",
+      32
+    ],
+    [
+      "Dercksen 2014 The Old Assyrian trade and its parti",
+      21
+    ],
+    [
+      "Dercksen, J. G. - Old Assyrian Institutions, MOS 4",
+      20
+    ],
+    [
+      "Dercksen, J. G. ed. - Assyria and Beyond, Studies ",
+      19
+    ],
+    [
+      "Dercksen 2014 Assyrian karum envoys in Mari. NABU ",
+      16
+    ],
+    [
+      "Van Driel, DR. G. - The Cult of Aššur. SSN 13, 196",
+      16
+    ],
+    [
+      "Hertel_2007_Dissertation_Old_Assyrian_Legal_Practi",
+      15
+    ]
+  ],
+  "parallel_sample": [],
+  "interlinear_sample": [],
+  "inline_sample": [
+    {
+      "akk": "nar-hi-is 12 ii-li-kam-ma ...",
+      "eng": "bind on the harness, fasten the ass-loads and\\nthen let information come to me how much the asses are carrying",
+      "pdf": "AOATT, 1972.pdf"
+    },
+    {
+      "akk": "er-da-ma",
+      "eng": "either carry the tin away\\nby horse, or load the donkeys.",
+      "pdf": "AOATT, 1972.pdf"
+    },
+    {
+      "akk": "ri-du-nim",
+      "eng": "I will let the donkeys\\ngo free, so that they can load your copper",
+      "pdf": "AOATT, 1972.pdf"
+    },
+    {
+      "akk": "a-na lu--qs-ut A 25 sa--ra-dim ak--ld",
+      "eng": "I kept back one donkey to load the\\nmerchandise of A (on it)",
+      "pdf": "AOATT, 1972.pdf"
+    },
+    {
+      "akk": "lu-ub-lu-nim",
+      "eng": "[When] I send servants to load up the goods,\\nlet them bring ßirikannu-textiles along with the goods",
+      "pdf": "AOATT, 1972.pdf"
+    }
+  ]
+}

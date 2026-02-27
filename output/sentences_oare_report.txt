@@ -1,0 +1,37 @@
+============================================================
+Sentences_Oare ペア生成レポート
+============================================================
+Sentences_Oare 総行数    : 9,782
+  ユニーク text_uuid     : 1,700
+published_texts (翻字あり): 7,953
+train.csv 総行数          : 1,562
+
+結合後テキスト数          : 1,417
+  train 除外              : 253
+  処理テキスト数          : 1,164
+    うち単文              : 146
+    うち複数文            : 1,018
+      first_word 成功     : 1,016
+      等分割フォールバック : 2
+
+生成ペア数                : 6,879
+出力ファイル              : C:\Users\syunr\Desktop\kaggle\Deep Past Challenge - Translate Akkadian to English\output\sentences_oare_pairs.csv
+
+翻字長: mean=91, median=62
+英訳長: mean=73, median=60
+
+サンプル (最初の5件):
+  [TL] GÚ 52 ma-na 5 GÍN AN.NA ù 10 ku-ta-ni ša en-um-a-šùr DUMU PUZUR4.IŠTAR ša ṭup-pí...
+  [EN] I entrusted 1 talent 52 minas 5 shekels tin and ten kutānum-textiles belonging t...
+
+  [TL] IGI pu-šu-ke-en6 DUMU sú-e-a IGI PUZUR4-a-šùr DUMU šu-lá-ba-an IGI a-mur-DINGIR ...
+  [EN] Pūšu-kēn son of Sueyya, Puzur-Aššūr son of Šū-Laban, Amur-ilī son of Ibbi-Sua....
+
+  [TL] a-na a-šùr-na-da qí-bi4-ma um-ma a-šùr-ta-ak-lá-ku-ma mì-šu ša ta-áš-pu-ra-ni um...
+  [EN] To Aššur-nādā from Asšur-taklāku:...
+
+  [TL] a-šur-SIPA i-šu-ú...
+  [EN] Libbaya owes Aššur-rēʾī 1 talent 16 minas refined silver....
+
+  [TL] iš-tù ḫa-muš-tim ša MAR.TU-ba-ni ù i-ku-nim a-na 25 ḫa-am-ša-tim i-ša-qal šu-ma ...
+  [EN] He will pay 25 weeks from the ḫamuštum of Amurrum-bāni and Ikūnim....
